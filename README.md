@@ -122,4 +122,3 @@ Les dades provenen de fonts de lliure accés (FBRef CC BY-SA 4.0, Understat i Tr
 ## Autor
 
 **Héctor Corzo Collado**  
-Grau en Ciència de Dades · UOC · 2025–2026
